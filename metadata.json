@@ -1,0 +1,6 @@
+{
+  "name": "Tool Room Admin Dashboard",
+  "description": "Desktop admin dashboard for monitoring tool room inventory movements and pending reorder requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
